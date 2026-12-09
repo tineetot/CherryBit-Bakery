@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home"
+        android:fontFamily="@font/pixelifysans"
+        android:icon="@drawable/home_icon"
+        android:title="Home" />
+    <item
+        android:id="@+id/create"
+        android:fontFamily="@font/pixelifysans"
+        android:icon="@drawable/create_icon"
+        android:title="Create" />
+    <item
+        android:id="@+id/mycakes"
+        android:fontFamily="@font/pixelifysans"
+        android:icon="@drawable/mycakes_icon"
+        android:title="My Cakes" />
+</menu>
