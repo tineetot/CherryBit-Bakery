@@ -66,9 +66,4 @@ The cake is three transparent images stacked in one frame (sponge, frosting, top
 
 ## Credits
 
-- Design, code and pixel art by Kristine Joice Borres
 - Fonts: [Pixelify Sans](https://fonts.google.com/specimen/Pixelify+Sans) and [Nunito](https://fonts.google.com/specimen/Nunito) from Google Fonts
-
-## Course
-
-BSIT-MWA, National University MOA. Android Development (AppDev).
