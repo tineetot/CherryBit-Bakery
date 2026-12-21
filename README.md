@@ -4,6 +4,12 @@ A cute pixel-art cake maker for Android. Pick a sponge, frosting and topping, wa
 
 Built with Java and XML in Android Studio as an Android Development (AppDev) course project.
 
+<p align="center">
+  <img src="assets/cherrybit-poster.png" 
+       alt="cherrybit bakery Android Application Showcase"
+       width="100%">
+</p>
+
 ## Features
 
 - **Bottom navigation** between three screens: Home, Create and My Cakes
