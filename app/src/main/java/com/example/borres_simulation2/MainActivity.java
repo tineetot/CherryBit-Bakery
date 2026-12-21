@@ -25,11 +25,8 @@ public class MainActivity extends AppCompatActivity {
             if(id == R.id.home){
                 loadFragments(HomeFragment.class);
                 return true;
-            } else if (id == R.id.create){
+            } else if (id == R.id.create) {
                 loadFragments(CreateFragment.class);
-                return true;
-            } else if (id == R.id.mycakes) {
-                loadFragments(SavedFragment.class);
                 return true;
             }
             return false;
